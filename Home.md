@@ -1,7 +1,7 @@
 Welcome to the mayfes2017 wiki!
 ## Chainerのインストール
 * python3を使用できるというのと, chainerのinstallが容易というのがメリット
-* cuda-8.0を(このサイト)[http://qiita.com/yukoba/items/3692f1cb677b2383c983]に従いinstall(cuda-8.0の部分だけ実行してください)
+* cuda-8.0を[このサイト](http://qiita.com/yukoba/items/3692f1cb677b2383c983)に従いinstall(cuda-8.0の部分だけ実行してください)
   * cudaは学科PCのGPUを使用するためのライブラリ
 * chainerをinstallする
 ```bash
