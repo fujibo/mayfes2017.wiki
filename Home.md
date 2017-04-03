@@ -10,8 +10,7 @@ $ pip install chainer
   * package不足でエラーが出た場合はそのパッケージをpipで同様の感じでinstallしてください
   * 今回したpython2.7のための環境構築は不要になりました. 今後良ければ別の機会に使ってください.
   * 質問はslackにてどうぞ
-* 動作確認用
-https://github.com/pfnet/chainer のレポジトリをダウンロードして
+* 動作確認をするためにhttps://github.com/pfnet/chainer のレポジトリをダウンロードして以下を行う
 ```bash
 $ cd ./chainer/examples/mnist/
 # cpu版のテスト
