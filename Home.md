@@ -45,3 +45,14 @@ $ pip install bottle
 
 ## JavaScript系
 * [JQuery](http://jquery.com/), [d3.js](https://d3js.org/)
+
+# Tips
+## Ubuntu
+### 複数のワークスペースを使用する方法
+* 右上の電源ボタンをクリック->システム設定->外観->挙動->ワークスペースを有効にするにチェック
+### ショートカットキー
+* windows key長押でショートカットキーが表示される. 例えば以下のようなもの.
+  * Ctrl + Alt + T -> terminal 起動
+  * Ctrl + Alt + (左右上下) -> ワークスペースの切り替え
+  * windows key + w でそのワークスペースでのウィンドウを概観する
+  * windows key + s でワークスペースを選択できるようになる
