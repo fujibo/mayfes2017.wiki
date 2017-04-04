@@ -29,13 +29,13 @@ $ ./train_mnist.py --gpu 0
 ```
 
 ## bottle
-* install
+* install方法
 ```bash
 $ pip install bottle
 ```
 * 参考URL
-http://myenigma.hatenablog.com/entry/2015/06/27/112553
-https://bottlepy.org/docs/dev/
+  * http://myenigma.hatenablog.com/entry/2015/06/27/112553
+  * https://bottlepy.org/docs/dev/
 
 ## lopq
 * ```pip install lopq```としてinstall
