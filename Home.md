@@ -37,5 +37,11 @@ $ pip install bottle
 http://myenigma.hatenablog.com/entry/2015/06/27/112553
 https://bottlepy.org/docs/dev/
 
+## lopq
+* ```pip install lopq```としてinstall
+* https://github.com/yahoo/lopq/tree/master/python のREADMEを読めばなんとなく分かるかも
+* PQ(Product Quantization)の基礎は[このサイト](http://mglab.blogspot.jp/2011/11/product-quantization.html)がわかりやすいかも
+* PQの詳細(ライブラリでの実装)は[ここ](https://github.com/yahoo/lopq)のREADME.mdを読むと良い
+
 ## JavaScript系
 * [JQuery](http://jquery.com/), [d3.js](https://d3js.org/)
