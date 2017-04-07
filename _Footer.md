@@ -8,5 +8,6 @@
 ## Tips
 * [Ubuntu](https://github.com/fujibo/mayfes2017/wiki#Ubuntu)
 * [Githubの使い方](https://github.com/fujibo/mayfes2017/wiki#Githubの使い方)
+* [通信](https://github.com/fujibo/mayfes2017/wiki#通信)
 
 [フッターを編集](https://github.com/fujibo/mayfes2017/wiki/_Footer/_edit)
