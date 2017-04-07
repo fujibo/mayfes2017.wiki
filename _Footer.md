@@ -1,0 +1,11 @@
+## ライブラリなど
+* [Anaconda](https://github.com/fujibo/mayfes2017/wiki#anaconda)
+* [Chainer](https://github.com/fujibo/mayfes2017/wiki#chainer)
+* [bottle](https://github.com/fujibo/mayfes2017/wiki#bottle)
+* [lopq](https://github.com/fujibo/mayfes2017/wiki#lopq)
+* [JavaScript系](https://github.com/fujibo/mayfes2017/wiki#javascript系)
+
+## Tips
+* [Ubuntu](https://github.com/fujibo/mayfes2017/wiki#Ubuntu)
+* [Githubの使い方](https://github.com/fujibo/mayfes2017/wiki#Githubの使い方)
+[サイドバーを編集](https://github.com/fujibo/mayfes2017/wiki/_Sidebar/_edit)
