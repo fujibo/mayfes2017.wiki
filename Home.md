@@ -56,3 +56,26 @@ $ pip install bottle
   * Ctrl + Alt + (左右上下) -> ワークスペースの切り替え
   * windows key + w でそのワークスペースでのウィンドウを概観する
   * windows key + s でワークスペースを選択できるようになる
+
+## Githubの使い方
+```bash
+# ファイルの追加
+$ git add (file name)
+# ファイル全ての追加
+$ git add .
+```
+```bash
+# メッセージを添える
+$ git commit -m "メッセージ"
+# エディタでメッセージを添える
+$ git commit
+# その後エディタを保存する(文字なしは不可)
+```
+```bash
+# githubに反映させる
+$ git push origin master
+```
+```bash
+# githubの変更を受け取る
+$ git pull origin master
+```
