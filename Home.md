@@ -59,6 +59,10 @@ $ pip install bottle
 
 ## Githubの使い方
 ```bash
+# 状態確認．こまめにするとよい．
+$ git status
+```
+```bash
 # ファイルの追加
 $ git add (file name)
 # ファイル全ての追加
@@ -78,4 +82,12 @@ $ git push origin master
 ```bash
 # githubの変更を受け取る
 $ git pull origin master
+```
+```bash
+# ログの表示
+$ git log
+```
+```bash
+# ローカルでgitを使用したい時(git cloneで入れたフォルダは済状態)
+$ git init
 ```
