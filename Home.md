@@ -93,5 +93,4 @@ $ git init
 ```
 
 ## 通信の仕組み
-file:///home/kt/Downloads/IMG_20170407_154904.jpg
-
+![communications](https://github.com/fujibo/mayfes2017/blob/wiki/communications.jpg)
