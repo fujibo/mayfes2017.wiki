@@ -38,6 +38,7 @@ $ pip install bottle
   * https://bottlepy.org/docs/dev/
 
 ## lopq
+* **Python2** のみに対応
 * ```pip install lopq```としてinstall
 * https://github.com/yahoo/lopq/tree/master/python のREADMEを読めばなんとなく分かるかも
 * PQ(Product Quantization)の基礎は[このサイト](http://mglab.blogspot.jp/2011/11/product-quantization.html)がわかりやすいかも
