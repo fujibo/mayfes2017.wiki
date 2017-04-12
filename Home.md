@@ -6,6 +6,13 @@ Welcome to the mayfes2017 wiki!
 * shellを一度閉じて再び開く
 * pythonとしてanacondaの文字列が見られればinstall終了
 
+## OpenCV
+以下のどちらかではないかと思います．
+```bash
+$ conda install -c https://conda.binstar.org/menpo opencv3
+$ conda install -c mempo opencv3
+```
+
 ## Chainer
 * chainerはcaffeと同様, ディープラーニングをするためのライブラリ
 * python3を使用できるというのと, chainerのinstallがcaffeより容易というのがメリット
@@ -15,7 +22,6 @@ Welcome to the mayfes2017 wiki!
 ```bash
 $ pip install chainer
 ```
-  * opencvが必要な場合は```conda install -c mempo opencv3```でinstallしてください
   * その他package不足でエラーが出た場合はそのパッケージをpipで同様の感じでinstallしてください
   * 今回したpython2.7のための環境構築は不要になりました. 今後良ければ別の機会に使ってください.
   * 質問はslackにてどうぞ
