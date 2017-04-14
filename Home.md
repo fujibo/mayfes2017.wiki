@@ -3,6 +3,7 @@ Welcome to the mayfes2017 wiki!
 * USBからデータを受け取る
 * ```chmod +x sample_c```で実行ファイル化する
 * ```./sample_c```
+* **cv2がないと言われたらhttps://github.com/fujibo/mayfes2017/wiki#opencvを見る**
 * result_chainer が検索の結果
 
 # ライブラリなど
