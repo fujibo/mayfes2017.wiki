@@ -1,4 +1,10 @@
 Welcome to the mayfes2017 wiki!
+# 検索
+* USBからデータを受け取る
+* ```chmod +x sample_c```で実行ファイル化する
+* ```./sample_c```
+* result_chainer が検索の結果
+
 # ライブラリなど
 ## Anaconda
 * [このサイト](https://www.continuum.io/downloads)に従いPython3.6のものをインストールする
