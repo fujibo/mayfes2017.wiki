@@ -16,8 +16,8 @@ Welcome to the mayfes2017 wiki!
 ## OpenCV
 以下のどちらかではないかと思います．
 ```bash
-$ conda install -c https://conda.binstar.org/menpo opencv3
 $ conda install -c menpo opencv3
+$ conda install -c https://conda.binstar.org/menpo opencv3
 ```
 
 ## Chainer
