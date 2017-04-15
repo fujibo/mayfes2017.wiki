@@ -57,6 +57,14 @@ $ pip install bottle
 * PQ(Product Quantization)の基礎は[このサイト](http://mglab.blogspot.jp/2011/11/product-quantization.html)がわかりやすいかも
 * PQの詳細(ライブラリでの実装)は[ここ](https://github.com/yahoo/lopq)のREADME.mdを読むと良い
 
+## ipdb
+* ```pip install ipdb```
+* プログラムを実行中にデバッグが可能
+* 一からデバッグしたい場合はpdb(python debuggerの略と思われる)を使用すればよいが，途中から行いたいときはソースコード中に以下のコードを追加する．
+```python
+import ipdb; ipdb.set_trace()
+```
+* atomであればipdbと入力してタブ補完で使用可能
 ## JavaScript系
 * [JQuery](http://jquery.com/), [d3.js](https://d3js.org/)
 
