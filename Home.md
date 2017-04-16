@@ -20,6 +20,11 @@ $ conda install -c menpo opencv3
 $ conda install -c https://conda.binstar.org/menpo opencv3
 ```
 
+## NumPy
+* Anacondaでは標準で入っている，**行列計算用のライブラリ**
+* 今回はコサイン類似度を計算するために主に使用する
+* GPUを使用する場合はChainerを入力した時に入るCuPyを使用すると良い（完全に対応があるわけではない）．ただしGPUのメモリを超えるような計算はできないので注意
+
 ## Chainer
 * chainerはcaffeと同様, ディープラーニングをするためのライブラリ
 * python3を使用できるというのと, chainerのinstallがcaffeより容易というのがメリット
