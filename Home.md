@@ -1,10 +1,15 @@
 Welcome to the mayfes2017 wiki!
 # 検索
+## テスト
 * USBからデータを受け取る
 * ```chmod +x sample_c```で実行ファイル化する
 * ```./sample_c```
 * **cv2がないと言われたら https://github.com/fujibo/mayfes2017/wiki#opencv** を見る
 * result_chainer が検索の結果
+
+## 本番？
+* ```ln -s (mayfes2017のディレクトリ)/sample/retrival.py exec.py```として，現在のディレクトリにリンクを作成
+* sample_cのchainer_retrival_selective.pyの部分をexec.pyと編集
 
 # ライブラリなど
 ## Anaconda
@@ -14,7 +19,9 @@ Welcome to the mayfes2017 wiki!
 * pythonとしてanacondaの文字列が見られればinstall終了
 
 ## OpenCV
-以下のどちらかではないかと思います．
+* 画像を扱うためのライブラリ
+* python3で使用するにはソースコードからビルドするか，anacondaをinstallしたときのcondaを使用してインストール
+* condaを使用する場合は以下のどちらか
 ```bash
 $ conda install -c menpo opencv3
 $ conda install -c https://conda.binstar.org/menpo opencv3
