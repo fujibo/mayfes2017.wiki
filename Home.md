@@ -23,6 +23,7 @@ Welcome to the mayfes2017 wiki!
   * オブジェクトといっても関数は無理っぽい？
 * caffemodelの読み込みに時間がかかるため，そのパラメータの保存のために使用
   * caffemodelは層の構造とそのパラメータを全て保持しているが，pickleを使用した場合はパラメータをpickleで，層の構造を直接記述することで保持
+* 参考サイト: http://blog.amedama.jp/entry/2015/12/05/132520
 
 ## OpenCV
 * 画像を扱うためのライブラリ
